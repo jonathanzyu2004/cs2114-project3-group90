@@ -1,5 +1,5 @@
 1. What changed from the spec, and why?
-The main change is we 
+The main change is we decided which parts of the stretch goals to actually implemt. We also decided to only allow activities to be added in order so it follows the guidelines of the project more.
 2. What does “separation of concerns” mean to you after this project?
 It means that the each class and method should have one function. After this project I see it as a way to make code more adaptable because it is easier to fix only one function. It is also makes the code easier to quickly understand. 
 3. Where did keeping the model and view apart pay off?
