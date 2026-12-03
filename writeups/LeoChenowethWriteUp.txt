@@ -1,0 +1,13 @@
+1. What changed from the spec, and why?
+The main change is we decided which parts of the stretch goals to actually implemt. We also decided to only allow activities to be added in order so it follows the guidelines of the project more.
+2. What does “separation of concerns” mean to you after this project?
+It means that the each class and method should have one function. After this project I see it as a way to make code more adaptable because it is easier to fix only one function. It is also makes the code easier to quickly understand. 
+3. Where did keeping the model and view apart pay off?
+It helped when trying to update the code and test the code. It did make it feel like it to took more effort to code because that is not how I'm used to coding. It was also easier to see where helper methods could be used to reduce the code length and to simplify it.
+4. What did adding your D4 feature reveal about your design — and what would you draw differently if you started over?
+We added end dates to activities and made it so the activities would be automatically completed. The changes were very easy to do because of how the design of classes was set up so we only had to work on certain sections of the code.
+5. Where did MVC feel like overhead, and how did you handle it?
+A lot of the code felt repetive like the view so we used helper methods to reduce the unnecessary repetition.
+6. How did your approach to using GenAI shift across all three projects? (Draw on your GenAI notes from each deliverable.)
+I didn't really use GenAI much throughout the projects. The second and third project I had problems with trying to get VScode/Github to work because I kept having problems. I think using GenAI for my problems should not have been the only solution because both problems only required a simple fix, however the ai's wanted to do solutions that would work, however would have complicated everything and would potentially lead to problems down the line.
+In the actual coding I only ever used it for the repetive parts because I felt like I should be writing most of the code because I am taking the class to learn how to code and I care much less about the skill to ask an AI to code. I also feel like there is value in trying to find a mistake or problem myself so I would mostly try and rely on only myself.
