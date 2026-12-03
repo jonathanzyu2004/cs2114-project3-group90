@@ -2,6 +2,13 @@ import java.time.LocalDate;
 import java.time.LocalTime;
 import java.time.Duration;
 
+// -------------------------------------------------------------------------
+/**
+ * Acts the activity object storing the time name date and location
+ * 
+ * @author Alexander Chai
+ * @version 2026.11.12
+ */
 public class Activity
 {
     private String name;
@@ -25,6 +32,7 @@ public class Activity
      *            Activity start time
      * @param description
      *            Activity description
+     * @param endTime
      */
     public Activity(
         String name,
@@ -39,7 +47,7 @@ public class Activity
         this.date = date;
         this.time = time;
         this.endTime = endTime;
-        
+
         if (description == null || description.trim().isEmpty())
         {
             this.description = "No description";
@@ -52,42 +60,84 @@ public class Activity
     }
 
 
+    // ----------------------------------------------------------
+    /**
+     * Return name
+     * 
+     * @return name
+     */
     public String getName()
     {
         return name;
     }
 
 
+    // ----------------------------------------------------------
+    /**
+     * Return location
+     * 
+     * @return location
+     */
     public String getLocation()
     {
         return location;
     }
 
 
+    // ----------------------------------------------------------
+    /**
+     * Return date
+     * 
+     * @return date
+     */
     public LocalDate getDate()
     {
         return date;
     }
 
 
+    // ----------------------------------------------------------
+    /**
+     * Return time
+     * 
+     * @return time
+     */
     public LocalTime getTime()
     {
         return time;
     }
 
 
+    // ----------------------------------------------------------
+    /**
+     * Return description
+     * 
+     * @return description
+     */
     public String getDescription()
     {
         return description;
     }
 
 
+    // ----------------------------------------------------------
+    /**
+     * Return if completed
+     * 
+     * @return competed
+     */
     public boolean isCompleted()
     {
         return completed;
     }
 
 
+    // ----------------------------------------------------------
+    /**
+     * set the name
+     * 
+     * @param name
+     */
     public void setName(String name)
     {
         if (name != null && !name.trim().isEmpty())
@@ -97,6 +147,12 @@ public class Activity
     }
 
 
+    // ----------------------------------------------------------
+    /**
+     * set the location
+     * 
+     * @param location
+     */
     public void setLocation(String location)
     {
         if (location != null)
@@ -106,6 +162,12 @@ public class Activity
     }
 
 
+    // ----------------------------------------------------------
+    /**
+     * set the date
+     * 
+     * @param date
+     */
     public void setDate(LocalDate date)
     {
         if (date != null)
@@ -115,6 +177,12 @@ public class Activity
     }
 
 
+    // ----------------------------------------------------------
+    /**
+     * set the time
+     * 
+     * @param time
+     */
     public void setTime(LocalTime time)
     {
         if (time != null)
@@ -124,6 +192,12 @@ public class Activity
     }
 
 
+    // ----------------------------------------------------------
+    /**
+     * set the description
+     * 
+     * @param description
+     */
     public void setDescription(String description)
     {
         if (description != null)
@@ -143,27 +217,59 @@ public class Activity
         this.completed = true;
         return this.completed;
     }
-    
-    public LocalTime getEndTime() {
+
+
+    // ----------------------------------------------------------
+    /**
+     * return end time
+     * 
+     * @return end time
+     */
+    public LocalTime getEndTime()
+    {
         return endTime;
     }
 
-    public Duration getDuration() {
-        if (time == null || endTime == null) {
+
+    // ----------------------------------------------------------
+    /**
+     * return the duration if it exists
+     * 
+     * @return duration
+     */
+    public Duration getDuration()
+    {
+        if (time == null || endTime == null)
+        {
             return Duration.ZERO;
         }
 
         return Duration.between(time, endTime);
     }
 
-    public boolean hasValidTimeRange() {
-        return time != null
-            && endTime != null
-            && endTime.isAfter(time);
+
+    // ----------------------------------------------------------
+    /**
+     * check valid time range
+     * 
+     * @return if time range is valid
+     */
+    public boolean hasValidTimeRange()
+    {
+        return time != null && endTime != null && endTime.isAfter(time);
     }
-    
-    public void setEndTime(LocalTime endTime) {
-        if (endTime != null) {
+
+
+    // ----------------------------------------------------------
+    /**
+     * change the end time of an activity
+     * 
+     * @param endTime
+     */
+    public void setEndTime(LocalTime endTime)
+    {
+        if (endTime != null)
+        {
             this.endTime = endTime;
         }
     }
